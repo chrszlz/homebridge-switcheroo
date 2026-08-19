@@ -34,7 +34,7 @@ function Switcheroo(log, config) {
             break;
 
         case 'multiswitch':
-            this.multiswitch = config.multiswitch;
+            this.multiswitch = Array.isArray(config.multiswitch) ? config.multiswitch : [];
             this.off_path = config.off_path;
             break;
 
